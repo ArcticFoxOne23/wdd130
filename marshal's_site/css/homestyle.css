@@ -14,7 +14,7 @@ body {
     background: var(--background);
     font-size:large;
 }
-h1, h2, h3 {
+h1, h2, h3, h4, h5 {
     font-family: var(--heading-font)
 }
 header {
@@ -26,23 +26,24 @@ header {
     padding: 0 20px;
     height: 60px;
 }
+
 .logo {
-  height: 40px;
+  height: 45px;
   width: auto;
-  display: block;
+  display:block;
 }
 nav {
     display:flex;
     align-items: center;
 }
-nav a {
+nav .nav-links {
     justify-content: center;
     text-decoration: none;
     padding: 0 16px;
     color: var(--primary-color);
     font-weight: bold;
 }
-nav a:hover {
+nav .nav-links:hover {
     background-color: var(--background);
     color: var(--secondary-color);
 }
@@ -78,4 +79,71 @@ nav a:hover {
 }
 .hero button:hover {
     background-color:orange;
+}
+
+#examples {
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr;
+    place-content:center;
+    text-align:center;
+}
+#catalog {
+    display:grid;
+    grid-template-columns:200px 1fr 1fr 1fr;
+    place-content:center;
+    text-align:center;
+}
+
+.project-card {
+    width:400px;
+    height:550px;
+    justify-self:center;
+    background-color: var(--primary-color);
+    margin: 50px 0px 100px;
+    border-radius:25px;
+}
+#examples img {
+    width:90%;
+    height:400px;
+}
+#catalog img {
+    width:90%;
+    height:400px;
+}
+#birdbox {
+    object-fit: cover;
+}
+.project-type {
+    align-self:left;
+    width:fit-content;
+    margin-left:25px;
+    border-radius:10px;
+}
+.project-type h4 {
+    color:white;
+    padding:5px;
+}
+.woodworking {
+    background-color:#bca988;
+}
+.chainmail {
+    background-color:rgba(192, 192, 192, 0.894);
+}
+.leatherworking {
+    background-color:#906a54;
+}
+
+
+footer {
+    background-color:lightgrey;
+    height:300px;
+
+}
+.footer-links {
+    display:grid;
+    grid-template-columns:100px 100px;
+}
+.footer-sites {
+    text-decoration:none;
+    text-align:center;
 }
